@@ -18,8 +18,8 @@
 * <b>REBOOT ARDUINO IDE BEFORE DOING NEXT STEP</b>
 
 ## 3. Compile Easy LoRa source code
-* Go to EasyLoraGateway, open the main ino - EasyLoraGateway.ino
-![gw-src4](https://user-images.githubusercontent.com/29994971/40825138-eb794a88-65a0-11e8-90c8-c4e5b6708e20.jpg)
+* Go to EasyLoRaIndustrialNode, open the main ino - EasyLoRaIndustrialNode.ino
+![image](https://user-images.githubusercontent.com/29994971/58617748-2cad6f80-82eb-11e9-9b60-8866cd19f4ba.png)
 
 * Select board ESP32 Dev Module
 ![gw-src5](https://user-images.githubusercontent.com/29994971/40825346-7fa59b1c-65a1-11e8-992a-3e184ad2a95c.jpg)
