@@ -5,7 +5,7 @@ This project is sponsored by IoTThinks.com.
 
 ### EASY LORA
 Welcome to the Easy Lora Industrial Node WiKi! We are LoRa hobbyists. We hope you and us could learn something from this project.
-* Easy LoRa gateway v2's Wiki: https://github.com/IoTThinks/EasyLoRaGateway_v2/wiki
+* Easy LoRa gateway v2 Wiki: https://github.com/IoTThinks/EasyLoRaGateway_v2/wiki
 * Easy Lora Industrial Node WiKi: You're in HERE!
 
 ### 1. Goals
