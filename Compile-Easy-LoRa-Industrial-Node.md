@@ -22,7 +22,7 @@
 ![image](https://user-images.githubusercontent.com/29994971/58617748-2cad6f80-82eb-11e9-9b60-8866cd19f4ba.png)
 
 * Select board ESP32 Dev Module
-![gw-src5](https://user-images.githubusercontent.com/29994971/40825346-7fa59b1c-65a1-11e8-992a-3e184ad2a95c.jpg)
+![image](https://user-images.githubusercontent.com/29994971/58618412-caee0500-82ec-11e9-937f-1b9588820c4d.png)
 
 * Compile, if everything is OK, you will see "Done compiling".
 ![gw-src11](https://user-images.githubusercontent.com/29994971/40827177-0ace6016-65a7-11e8-9418-10dee3c973f2.jpg)
