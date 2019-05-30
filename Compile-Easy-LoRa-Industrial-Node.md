@@ -7,7 +7,7 @@
 
 ## 2. Download Easy LoRa source code
 * Use git to download or clone the whole source code, Clone or download > Download ZIP
-![gw-src2](https://user-images.githubusercontent.com/29994971/40824600-efb2eade-659e-11e8-8332-c3f0b9859226.jpg)
+![image](https://user-images.githubusercontent.com/29994971/58617602-c45e8e00-82ea-11e9-8b93-d54c5f216d7f.png)
 
 * Unzip the source code into a working folder
 ![gw-src3](https://user-images.githubusercontent.com/29994971/40824933-293f0ef8-65a0-11e8-81fc-29264a1487db.jpg)
