@@ -3,7 +3,7 @@ This project is sponsored by IoTThinks.com.
 * Home page: http://iotthinks.com/easy-lora-industrial-node
 * Facebook group - IoTThinks: https://www.facebook.com/groups/iotthinks
 
-![image](https://user-images.githubusercontent.com/29994971/58601603-b6d9e180-82b3-11e9-9872-7becc462359d.png)
+![Easy_LoRa_Industrial_Node](https://user-images.githubusercontent.com/29994971/58628489-06e09480-8304-11e9-8c9a-fa5f50ff87cd.JPG)
 
 ### EASY LORA
 Welcome to the Easy Lora Industrial Node WiKi! We are LoRa hobbyists. We hope you and us could learn something from this project.
