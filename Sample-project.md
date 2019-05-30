@@ -1,0 +1,1 @@
+## 1. Sample project with RS485 sensors, smoke sensor and SSR
