@@ -1,9 +1,12 @@
 ## 1. Install third-party library
 * Install third-party library in Arduino IDE, Tools > Include library > Manage Libraries
-![gw-src6](https://user-images.githubusercontent.com/29994971/40825534-05e9566e-65a2-11e8-944d-4635adea57da.jpg)
+![image](https://user-images.githubusercontent.com/29994971/58618024-bf4e0e80-82eb-11e9-9798-5ead6405e739.png)
 
 * Install library for LoRa, select "LoRa by Sandeep Mistry"
 ![gw-src8](https://user-images.githubusercontent.com/29994971/40826280-6a6ab662-65a4-11e8-83b1-907f28b9ee9f.jpg)
+
+* Install library for ModbusMaster at https://github.com/4-20ma/ModbusMaster
+![image](https://user-images.githubusercontent.com/29994971/58618182-279cf000-82ec-11e9-8fad-bb0d47330ecd.png)
 
 ## 2. Download Easy LoRa source code
 * Use git to download or clone the whole source code, Clone or download > Download ZIP
