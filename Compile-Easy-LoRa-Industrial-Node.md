@@ -25,6 +25,6 @@
 ![image](https://user-images.githubusercontent.com/29994971/58618412-caee0500-82ec-11e9-937f-1b9588820c4d.png)
 
 * Compile, if everything is OK, you will see "Done compiling".
-![gw-src11](https://user-images.githubusercontent.com/29994971/40827177-0ace6016-65a7-11e8-9418-10dee3c973f2.jpg)
+![image](https://user-images.githubusercontent.com/29994971/58618767-a3e40300-82ed-11e9-86bf-343ef06d722f.png)
 
 DONE.
