@@ -2,4 +2,6 @@
 
 ## 2. Program flow
 
-## 3. Configuration
+## 3. Assemble all hardwares
+
+## 4. Configuration
