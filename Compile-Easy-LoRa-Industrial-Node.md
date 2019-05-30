@@ -10,7 +10,7 @@
 ![image](https://user-images.githubusercontent.com/29994971/58617602-c45e8e00-82ea-11e9-8b93-d54c5f216d7f.png)
 
 * Unzip the source code into a working folder
-![gw-src3](https://user-images.githubusercontent.com/29994971/40824933-293f0ef8-65a0-11e8-81fc-29264a1487db.jpg)
+![image](https://user-images.githubusercontent.com/29994971/58617748-2cad6f80-82eb-11e9-9b60-8866cd19f4ba.png)
 
 * <b>REBOOT ARDUINO IDE BEFORE DOING NEXT STEP</b>
 
