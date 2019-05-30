@@ -1,6 +1,6 @@
-Put in every parts as in the following picture.
-* Put in 5v power adapter
-* Put in RJ45 ethernet cable. When the gateway obtains an IP, it will sound 3 beeps.
-* Put in RJ45 UART USB for uploading sketch and debugging. 
+Connect every parts as in the following picture.
+* Connect either 5v DC to  micro USB or 5-24v AC/DC to domino L and N. We can use micro USB to upload codes and debug codes.
+* Connect domino A+ and B- to A+ and B- of RS485 sensor.
+* Connect domino P1 and P2 to a commodity sensor or a SSR.
 
-![Easy LoRa Gateway - Connecting all](https://user-images.githubusercontent.com/29994971/56573463-4de3b780-65eb-11e9-9fd7-1683d506ea03.JPG)
+![Easy_LoRa_Industrial_Node - Connection](https://user-images.githubusercontent.com/29994971/58629215-0fd26580-8306-11e9-90ff-f58dd9da7ad1.JPG)
