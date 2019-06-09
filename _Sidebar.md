@@ -1,5 +1,5 @@
 # Documentation
-## [HOME](https://github.com/IoTThinks/EasyLoRaGateway_v2/wiki)
+## [HOME](https://github.com/IoTThinks/EasyLoRaNode_Industrial/wiki)
 
 ## 1. Hardware guide
 ### [1.1 Connect all hardwares](https://github.com/IoTThinks/EasyLoRaNode_Industrial/wiki/Connect-all-hardwares)
