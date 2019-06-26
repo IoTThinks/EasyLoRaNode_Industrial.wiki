@@ -7,7 +7,7 @@
 
 ## 2. Software guide
 ### [2.1 Setup Arduino IDE and ESP32](https://github.com/IoTThinks/EasyLoRaNode_Industrial/wiki/Setup-Arduino-IDE-and-ESP32)
-### [2.2 Compile Easy LoRa Gateway](https://github.com/IoTThinks/EasyLoRaNode_Industrial/wiki/Compile-Easy-LoRa-Gateway)
+### [2.2 Compile Easy LoRa Industrial Node](https://github.com/IoTThinks/EasyLoRaNode_Industrial/wiki/Compile-Easy-LoRa-Industrial-Node)
 
 ## 3. Sample projects
 ### [3.1 Sample project with RS485 sensors, smoke sensor and SSR](https://github.com/IoTThinks/EasyLoRaNode_Industrial/wiki/Sample-project-with-RS485-sensors,-smoke-sensor-and-SSR)
