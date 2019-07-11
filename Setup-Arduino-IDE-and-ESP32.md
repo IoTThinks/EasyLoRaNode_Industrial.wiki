@@ -16,12 +16,13 @@ ESP32 controlls GPIO, WiFi, BLE and even SPI for LoRa.
 
 Original instruction is at https://github.com/espressif/arduino-esp32
 
-* Put in stable release link into File > References > Settings > Additional Board manager URL > Click the icon and fill in https://dl.espressif.com/dl/package_esp32_index.json
+* Put in stable release link into File > References > Settings > Additional Board manager URL > Click the icon and fill in the link in A NEW LINE https://dl.espressif.com/dl/package_esp32_index.json
 ![image](https://user-images.githubusercontent.com/29994971/61023904-f0832980-a3d5-11e9-9854-a9bba0b3ec73.png)
 
+* Open Tools > Boards > Board Manager
 ![image](https://user-images.githubusercontent.com/29994971/61023856-c5003f00-a3d5-11e9-9db5-cdc51a0e0b83.png)
 
-
+* Search for ESP32 and click Install
 ![image](https://user-images.githubusercontent.com/29994971/61023812-9b471800-a3d5-11e9-99b3-abf502e92ec9.png)
 
 * Now open Arduino IDE, click Tools > Board > (scroll down) ESP32 Dev Module. If you see a lot of ESP32 boards, you've DONE successfully.
