@@ -11,7 +11,7 @@ Ok, click Install to install COM driver for Arduino IDE. Total is 4-5 times for 
 Done.
 
 ## 2. Install library for ESP32
-We need to install ESP32 library for Easy LoRa gateway as it uses ESP32 as the core processor.
+We need to install ESP32 library for this board as it uses ESP32 as the core processor.
 ESP32 controlls GPIO, WiFi, BLE and even SPI for LoRa.
 
 Original instruction is at https://github.com/espressif/arduino-esp32
