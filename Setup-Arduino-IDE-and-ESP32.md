@@ -13,9 +13,10 @@ Done.
 ## 2. Install library for ESP32
 We need to install ESP32 library for Easy LoRa gateway as it uses ESP32 as the core processor.
 ESP32 controlls GPIO, WiFi, BLE and even SPI for LoRa.
+
 Original instruction is at https://github.com/espressif/arduino-esp32
 
-
+* Put in stable release link into File > References > Settings > Additional Board manager URL > Click the icon and fill in https://dl.espressif.com/dl/package_esp32_index.json
 ![image](https://user-images.githubusercontent.com/29994971/61023904-f0832980-a3d5-11e9-9854-a9bba0b3ec73.png)
 
 ![image](https://user-images.githubusercontent.com/29994971/61023856-c5003f00-a3d5-11e9-9db5-cdc51a0e0b83.png)
