@@ -11,3 +11,6 @@
 
 ## 3. Sample projects
 ### [3.1 Sample project with RS485 sensors, smoke sensor and SSR](https://github.com/IoTThinks/EasyLoRaNode_Industrial/wiki/Sample-project-with-RS485-sensors,-smoke-sensor-and-SSR)
+
+## 4. Integration
+### [4.1 Integration with SonOff](https://github.com/IoTThinks/EasyLoRaNode_Industrial/wiki/Integration-to-other-systems)
